@@ -1,7 +1,7 @@
 {
  "format": 1,
  "id": "21134838970",
- "pobrano": "2026-12-09T05:55Z",
+ "pobrano": "2026-12-10T09:47Z",
  "zrodlo": "Strava API v3: /activities/{id}?include_all_efforts=true i /activities/{id}/streams (wszystkie typy, pełna rozdzielczość)",
  "prywatnosc": {"opis":"Zwift: współrzędne świata gry, bez przycinania","promien_m":0,"ukryte_punkty":0},
  "strumienie_meta": {"time":{"original_size":985,"resolution":"high","series_type":"distance"},"distance":{"original_size":985,"resolution":"high","series_type":"distance"},"latlng":{"original_size":985,"resolution":"high","series_type":"distance"},"altitude":{"original_size":985,"resolution":"high","series_type":"distance"},"velocity_smooth":{"original_size":985,"resolution":"high","series_type":"distance"},"cadence":{"original_size":985,"resolution":"high","series_type":"distance"},"watts":{"original_size":985,"resolution":"high","series_type":"distance"},"moving":{"original_size":985,"resolution":"high","series_type":"distance"},"grade_smooth":{"original_size":985,"resolution":"high","series_type":"distance"}},
