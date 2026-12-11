@@ -2,6 +2,26 @@
  "format": 1,
  "opis": "Indeks archiwum surowych danych jazd — szczegóły w surowe/README.md",
  "jazdy": {
+  "21300617189": {
+   "data": "2026-12-10T19:31:31Z",
+   "typ": "VirtualRide",
+   "nazwa": "Zwift - Strength Endurance + REV for :15 seconds",
+   "probek": 2601,
+   "strumienie": [
+    "time",
+    "distance",
+    "latlng",
+    "altitude",
+    "velocity_smooth",
+    "cadence",
+    "watts",
+    "moving",
+    "grade_smooth"
+   ],
+   "rowne_dlugosci": true,
+   "ukryte_gps": 0,
+   "pobrano": "2026-12-11T10:56Z"
+  },
   "21277297919": {
    "data": "2026-12-08T20:01:19Z",
    "typ": "VirtualRide",
@@ -20,7 +40,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-10T09:47Z"
+   "pobrano": "2026-12-11T10:56Z"
   },
   "21276946726": {
    "data": "2026-12-08T19:30:57Z",
@@ -40,7 +60,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-10T09:47Z"
+   "pobrano": "2026-12-11T10:56Z"
   },
   "21254358284": {
    "data": "2026-12-06T20:18:44Z",
@@ -60,7 +80,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-10T09:47Z"
+   "pobrano": "2026-12-11T10:56Z"
   },
   "21253867532": {
    "data": "2026-12-06T19:56:41Z",
@@ -80,7 +100,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-10T09:47Z"
+   "pobrano": "2026-12-11T10:56Z"
   },
   "21241044489": {
    "data": "2026-12-05T18:14:43Z",
@@ -100,7 +120,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-10T09:47Z"
+   "pobrano": "2026-12-11T10:56Z"
   },
   "21228586486": {
    "data": "2026-12-04T18:38:17Z",
@@ -120,7 +140,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-10T09:47Z"
+   "pobrano": "2026-12-11T10:57Z"
   },
   "21228377241": {
    "data": "2026-12-04T18:12:32Z",
@@ -140,7 +160,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-10T09:47Z"
+   "pobrano": "2026-12-11T10:57Z"
   },
   "21205904144": {
    "data": "2026-12-02T20:16:23Z",
@@ -160,7 +180,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-10T09:47Z"
+   "pobrano": "2026-12-11T10:57Z"
   },
   "21205760939": {
    "data": "2026-12-02T19:34:28Z",
@@ -180,7 +200,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-10T09:47Z"
+   "pobrano": "2026-12-11T10:57Z"
   },
   "21170331073": {
    "data": "2026-11-29T20:07:29Z",
@@ -200,7 +220,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-10T09:47Z"
+   "pobrano": "2026-12-11T10:57Z"
   },
   "21134838970": {
    "data": "2026-11-26T18:47:12Z",
@@ -2876,7 +2896,7 @@
    "pobrano": "2026-11-11T19:45Z"
   }
  },
- "zaktualizowano": "2026-12-10T09:47Z",
+ "zaktualizowano": "2026-12-11T10:57Z",
  "pominiete_nie_jazdy": 8,
- "liczba_jazd": 149
+ "liczba_jazd": 150
 }
