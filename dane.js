@@ -5,7 +5,7 @@
 
 window.DANE = {
 
-meta: {"pobrano":"2026-12-18T11:34","zrodlo":"Strava API (GitHub Actions): /athlete/activities + /activities/{id}","athlete_id":143761800,"liczba_aktywnosci":164,"zakres":["2024-07-31","2026-12-16"],"liczone_od":"2025-08-31","liczone_od_powod":"Decyzja Fryderyka z 19.08.2026: wcześniejsze daty nieistotne. Historia zostaje w pliku w całości — po prostu nie jest liczona. Zmiana tej jednej daty przywraca wszystko.","linia_podzialu":"2026-08-19","linia_podzialu_opis":"Przed tą datą jazdy mają tylko to, co daje Strava — bez wiatru, składu grupy i tętna. Nie uzupełniać wstecz.","typy_kolarskie":["Ride","VirtualRide"],"typy_kolarskie_opis":"Tylko te przerywają przerwę. E-bike, spacery, treki i biegi — nie.","pola_pominiete":["pr_count","achievement_count","kudos_count"],"pola_pominiete_powod":"Zmienne w czasie — stan na moment pobrania, nie fakt historyczny (13.08: 60 -> 59 w kilkanaście minut). Zapisać dopiero z datą pobrania obok.","segmenty_od":"2025-08-01","liczba_segmentow":523,"liczba_prob":2449,"jazd_z_moca":72,"jazd_z_rozkladem":81,"jazd_z_trasa":146,"jazd_z_przebiegiem":147},
+meta: {"pobrano":"2026-12-18T23:52","zrodlo":"Strava API (GitHub Actions): /athlete/activities + /activities/{id}","athlete_id":143761800,"liczba_aktywnosci":166,"zakres":["2024-07-31","2026-12-18"],"liczone_od":"2025-08-31","liczone_od_powod":"Decyzja Fryderyka z 19.08.2026: wcześniejsze daty nieistotne. Historia zostaje w pliku w całości — po prostu nie jest liczona. Zmiana tej jednej daty przywraca wszystko.","linia_podzialu":"2026-08-19","linia_podzialu_opis":"Przed tą datą jazdy mają tylko to, co daje Strava — bez wiatru, składu grupy i tętna. Nie uzupełniać wstecz.","typy_kolarskie":["Ride","VirtualRide"],"typy_kolarskie_opis":"Tylko te przerywają przerwę. E-bike, spacery, treki i biegi — nie.","pola_pominiete":["pr_count","achievement_count","kudos_count"],"pola_pominiete_powod":"Zmienne w czasie — stan na moment pobrania, nie fakt historyczny (13.08: 60 -> 59 w kilkanaście minut). Zapisać dopiero z datą pobrania obok.","segmenty_od":"2025-08-01","liczba_segmentow":530,"liczba_prob":2457,"jazd_z_moca":74,"jazd_z_rozkladem":83,"jazd_z_trasa":148,"jazd_z_przebiegiem":149},
 
 zalozenia: {
   "_opis": "Wariant B: tu i tylko tu żyją stałe modelu. Nigdy nie wpisywać ich w kod wykresu. Zmiana jednej liczby przelicza całą historię.",
@@ -2170,6 +2170,34 @@ strefy: {
         ],
         "tabela_tetno": null,
         "tabela_moc": "2026-10-10"
+      },
+      "21391579019": {
+        "tetno": null,
+        "moc": [
+          1694,
+          280,
+          8,
+          1,
+          0,
+          1,
+          0
+        ],
+        "tabela_tetno": null,
+        "tabela_moc": "2026-10-10"
+      },
+      "21391838896": {
+        "tetno": null,
+        "moc": [
+          1355,
+          460,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "tabela_tetno": null,
+        "tabela_moc": "2026-10-10"
       }
     }
   },
@@ -2460,6 +2488,7 @@ segmenty: [
   {"id":"14858897","nazwa":"Ciszyca-Opacz","dystans_m":2179.6,"nachylenie_proc":-0.3,"przewyzszenie_m":8.8},
   {"id":"12749761","nazwa":"Classique","dystans_m":5440.2,"nachylenie_proc":0,"przewyzszenie_m":14.6},
   {"id":"27191777","nazwa":"Classique Final 1km","dystans_m":962.3,"nachylenie_proc":-0.8,"przewyzszenie_m":7.8},
+  {"id":"35518926","nazwa":"Climb up from Oak Beck","dystans_m":1188.9,"nachylenie_proc":3.9,"przewyzszenie_m":46},
   {"id":"29622065","nazwa":"Climber's Gambit","dystans_m":27699.9,"nachylenie_proc":1.3,"przewyzszenie_m":380.2},
   {"id":"35697049","nazwa":"Coast Crusher","dystans_m":34663.9,"nachylenie_proc":0,"przewyzszenie_m":14},
   {"id":"38138499","nazwa":"Coast to Coast","dystans_m":24154.9,"nachylenie_proc":0,"przewyzszenie_m":49.8},
@@ -2614,6 +2643,8 @@ segmenty: [
   {"id":"12003383","nazwa":"Kołobrzeska shortcut do Głowackiego","dystans_m":1054,"nachylenie_proc":0.4,"przewyzszenie_m":4.2},
   {"id":"17677780","nazwa":"Kołobrzeska UP","dystans_m":1579.9,"nachylenie_proc":0.6,"przewyzszenie_m":8.9},
   {"id":"27139725","nazwa":"KOM Reverse Descent","dystans_m":708.5,"nachylenie_proc":-3.5,"przewyzszenie_m":26},
+  {"id":"27180074","nazwa":"KOM Reverse Descent","dystans_m":1211.4,"nachylenie_proc":-5.4,"przewyzszenie_m":65.8},
+  {"id":"27180109","nazwa":"KOM Reverse Up and Down","dystans_m":2363.5,"nachylenie_proc":-0.8,"przewyzszenie_m":65.8},
   {"id":"21134533","nazwa":"Konstancin (721) do skrzyżowania (712)","dystans_m":3358.1,"nachylenie_proc":-0.1,"przewyzszenie_m":5.3},
   {"id":"6766558","nazwa":"Konstancin-Obory Hopka","dystans_m":204.4,"nachylenie_proc":5.1,"przewyzszenie_m":10.4},
   {"id":"41508582","nazwa":"Konstanciniuniu (SFL)","dystans_m":815.1,"nachylenie_proc":-0.2,"przewyzszenie_m":1.6},
@@ -2730,6 +2761,7 @@ segmenty: [
   {"id":"15371077","nazwa":"Podlaska do Cieciszewa","dystans_m":2227.4,"nachylenie_proc":0,"przewyzszenie_m":8.3},
   {"id":"35368142","nazwa":"Podłęcze -> GK","dystans_m":5492.5,"nachylenie_proc":0.5,"przewyzszenie_m":30.1},
   {"id":"19770744","nazwa":"Polska Mickiewicza","dystans_m":679.9,"nachylenie_proc":-0.5,"przewyzszenie_m":8.1},
+  {"id":"27180252","nazwa":"Pot Bank Climb","dystans_m":768.1,"nachylenie_proc":7.7,"przewyzszenie_m":59.4},
   {"id":"22445342","nazwa":"Potulickich do Od lasu","dystans_m":766,"nachylenie_proc":0,"przewyzszenie_m":5.6},
   {"id":"25388104","nazwa":"Potulickich z lasu","dystans_m":748.9,"nachylenie_proc":-0.5,"przewyzszenie_m":3.4},
   {"id":"25411546","nazwa":"Powalki - Mecikal (dr.rowerowa)","dystans_m":8900.1,"nachylenie_proc":-0.3,"przewyzszenie_m":30},
@@ -2848,6 +2880,7 @@ segmenty: [
   {"id":"7198630","nazwa":"the long gassy sprint","dystans_m":1310,"nachylenie_proc":0,"przewyzszenie_m":0},
   {"id":"12749377","nazwa":"The Mall Sprint Forward","dystans_m":185.6,"nachylenie_proc":-1.4,"przewyzszenie_m":2.6},
   {"id":"20017449","nazwa":"The Short Gassy Sprint","dystans_m":450.7,"nachylenie_proc":0.3,"przewyzszenie_m":2},
+  {"id":"28433076","nazwa":"Three Village Loop","dystans_m":10515.9,"nachylenie_proc":0,"przewyzszenie_m":72.6},
   {"id":"20350376","nazwa":"Tick Tock","dystans_m":16889.7,"nachylenie_proc":0,"przewyzszenie_m":34.4},
   {"id":"38169050","nazwa":"Tidepool Sprint","dystans_m":317.9,"nachylenie_proc":-0.6,"przewyzszenie_m":1.8},
   {"id":"21343975","nazwa":"Titans Grove KOM","dystans_m":2618.3,"nachylenie_proc":2.2,"przewyzszenie_m":56.8},
@@ -2857,6 +2890,7 @@ segmenty: [
   {"id":"38734842","nazwa":"Tory - Czernica","dystans_m":2076.2,"nachylenie_proc":0,"przewyzszenie_m":11.6},
   {"id":"40550148","nazwa":"tory/AK","dystans_m":1205.7,"nachylenie_proc":0.5,"przewyzszenie_m":7.2},
   {"id":"40550113","nazwa":"tory###","dystans_m":1017.3,"nachylenie_proc":-0.1,"przewyzszenie_m":4.4},
+  {"id":"21758283","nazwa":"Tour of Tewit Well (Banner to Banner)","dystans_m":10851.2,"nachylenie_proc":0,"przewyzszenie_m":85.6},
   {"id":"30412571","nazwa":"Tower Sprint","dystans_m":312.8,"nachylenie_proc":-0.4,"przewyzszenie_m":2.6},
   {"id":"38168840","nazwa":"Tower Sprint Reverse","dystans_m":287.8,"nachylenie_proc":-0.3,"przewyzszenie_m":3.2},
   {"id":"36943032","nazwa":"TRIPOWER TT a","dystans_m":5331.1,"nachylenie_proc":0,"przewyzszenie_m":3.6},
@@ -2897,6 +2931,7 @@ segmenty: [
   {"id":"21624646","nazwa":"Wólka Dworska_Cieciszew","dystans_m":6530.6,"nachylenie_proc":0,"przewyzszenie_m":3.2},
   {"id":"21624680","nazwa":"Wólka Dworska_Dębówka","dystans_m":5278.9,"nachylenie_proc":0,"przewyzszenie_m":3},
   {"id":"3547663","nazwa":"Wólka Prime","dystans_m":817.3,"nachylenie_proc":1.8,"przewyzszenie_m":14.4},
+  {"id":"21747891","nazwa":"Yorkshire KOM Reverse","dystans_m":1162.5,"nachylenie_proc":4.1,"przewyzszenie_m":48},
   {"id":"35166067","nazwa":"Z Wybudowanych na Brusy","dystans_m":2282.3,"nachylenie_proc":0.3,"przewyzszenie_m":10.8},
   {"id":"31480454","nazwa":"Za Bielawą ","dystans_m":1087.6,"nachylenie_proc":-0.1,"przewyzszenie_m":1.2},
   {"id":"34746382","nazwa":"zartolin","dystans_m":6850.7,"nachylenie_proc":0,"przewyzszenie_m":5},
@@ -3719,6 +3754,8 @@ proby: [
   {"od":3606,"do":4392,"id":"3532404668276032500","s":"21624680","a":"20088445195","czas_s":786,"moc_S":null,"z_miernika":0,"tetno":133},
   {"od":1054,"do":2241,"id":"3529426695373755400","s":"21711698","a":"19972642177","czas_s":1187,"moc_S":null,"z_miernika":0,"tetno":139},
   {"od":979,"do":1961,"id":"3531729840279077000","s":"21711698","a":"20064645010","czas_s":982,"moc_S":null,"z_miernika":0,"tetno":157},
+  {"od":105,"do":438,"id":"3569103845850307000","s":"21747891","a":"21391579019","czas_s":333,"moc_S":102,"z_miernika":1,"tetno":null},
+  {"od":21,"do":1883,"id":"3569103845848084000","s":"21758283","a":"21391579019","czas_s":1862,"moc_S":107.3,"z_miernika":1,"tetno":null},
   {"od":4073,"do":4755,"id":"3493618722144840000","s":"21770497","a":"18635140776","czas_s":747,"moc_S":null,"z_miernika":0,"tetno":null},
   {"od":1463,"do":2219,"id":"3529426695374075000","s":"21770497","a":"19972642177","czas_s":756,"moc_S":null,"z_miernika":0,"tetno":137},
   {"od":1304,"do":1945,"id":"3531729840277241000","s":"21770497","a":"20064645010","czas_s":641,"moc_S":null,"z_miernika":0,"tetno":157},
@@ -4069,6 +4106,9 @@ proby: [
   {"od":183,"do":287,"id":"3565465001491710500","s":"27139760","a":"21277297919","czas_s":104,"moc_S":106.9,"z_miernika":1,"tetno":null},
   {"od":901,"do":995,"id":"3568370241434457600","s":"27139760","a":"21370041915","czas_s":94,"moc_S":164.8,"z_miernika":1,"tetno":null},
   {"od":2772,"do":2868,"id":"3568370241435186700","s":"27139760","a":"21370041915","czas_s":96,"moc_S":107.7,"z_miernika":1,"tetno":null},
+  {"od":438,"do":527,"id":"3569103845849790000","s":"27180074","a":"21391579019","czas_s":89,"moc_S":108.4,"z_miernika":1,"tetno":null},
+  {"od":105,"do":527,"id":"3569103845848509000","s":"27180109","a":"21391579019","czas_s":422,"moc_S":103.3,"z_miernika":1,"tetno":null},
+  {"od":957,"do":1336,"id":"3569103845848124000","s":"27180252","a":"21391579019","czas_s":379,"moc_S":107.7,"z_miernika":1,"tetno":null},
   {"od":512,"do":3588,"id":"3540817639503239000","s":"27180288","a":"20411147741","czas_s":3076,"moc_S":117.9,"z_miernika":1,"tetno":135},
   {"od":3235,"do":3588,"id":"3540817639502833700","s":"27180301","a":"20411147741","czas_s":353,"moc_S":123.8,"z_miernika":1,"tetno":134},
   {"od":488,"do":622,"id":"3418370300446256000","s":"27191771","a":"16286281071","czas_s":134,"moc_S":109.5,"z_miernika":1,"tetno":null},
@@ -4138,6 +4178,7 @@ proby: [
   {"od":466,"do":650,"id":"3564753991557842000","s":"28383456","a":"21254358284","czas_s":184,"moc_S":128.3,"z_miernika":1,"tetno":null},
   {"od":1621,"do":1809,"id":"3564753991556987000","s":"28383456","a":"21254358284","czas_s":188,"moc_S":122.2,"z_miernika":1,"tetno":null},
   {"od":2773,"do":2958,"id":"3564753991555739600","s":"28383456","a":"21254358284","czas_s":185,"moc_S":122.7,"z_miernika":1,"tetno":null},
+  {"od":15,"do":1453,"id":"3569113679312116000","s":"28433076","a":"21391838896","czas_s":1438,"moc_S":108.3,"z_miernika":1,"tetno":null},
   {"od":692,"do":1068,"id":"3397259412307942400","s":"28455715","a":"15650458577","czas_s":383,"moc_S":null,"z_miernika":0,"tetno":null},
   {"od":721,"do":1119,"id":"3397616292717507000","s":"28455715","a":"15659929857","czas_s":399,"moc_S":null,"z_miernika":0,"tetno":null},
   {"od":1648,"do":2028,"id":"3399421775688626000","s":"28455715","a":"15718034220","czas_s":382,"moc_S":null,"z_miernika":0,"tetno":null},
@@ -4454,6 +4495,7 @@ proby: [
   {"od":2218,"do":2377,"id":"3531729840275705000","s":"35491843","a":"20064645010","czas_s":159,"moc_S":null,"z_miernika":0,"tetno":158},
   {"od":509,"do":817,"id":"3514960599657015300","s":"35500573","a":"19415474905","czas_s":308,"moc_S":null,"z_miernika":0,"tetno":null},
   {"od":7610,"do":7927,"id":"3514961047370866700","s":"35500573","a":"19415496764","czas_s":317,"moc_S":null,"z_miernika":0,"tetno":null},
+  {"od":527,"do":842,"id":"3569103845851299300","s":"35518926","a":"21391579019","czas_s":315,"moc_S":107.9,"z_miernika":1,"tetno":null},
   {"od":668,"do":1070,"id":"3397259412306313000","s":"35562668","a":"15650458577","czas_s":409,"moc_S":null,"z_miernika":0,"tetno":null},
   {"od":697,"do":1122,"id":"3397616292721256000","s":"35562668","a":"15659929857","czas_s":426,"moc_S":null,"z_miernika":0,"tetno":null},
   {"od":1622,"do":2031,"id":"3399421775688471600","s":"35562668","a":"15718034220","czas_s":411,"moc_S":null,"z_miernika":0,"tetno":null},
@@ -4640,6 +4682,7 @@ proby: [
   {"od":2469,"do":2492,"id":"3418726362372609000","s":"38168897","a":"16296395304","czas_s":23,"moc_S":108.3,"z_miernika":1,"tetno":null},
   {"od":1225,"do":1240,"id":"3418726362369114000","s":"38168940","a":"16296395304","czas_s":15,"moc_S":109.6,"z_miernika":1,"tetno":null},
   {"od":3122,"do":3138,"id":"3418726362370414600","s":"38168940","a":"16296395304","czas_s":16,"moc_S":69.8,"z_miernika":1,"tetno":null},
+  {"od":1439,"do":1453,"id":"3569113679310977500","s":"38168940","a":"21391838896","czas_s":14,"moc_S":114.3,"z_miernika":1,"tetno":null},
   {"od":478,"do":500,"id":"3563987808776276500","s":"38169040","a":"21228377241","czas_s":22,"moc_S":212.3,"z_miernika":1,"tetno":null},
   {"od":781,"do":813,"id":"3563987808774570500","s":"38169050","a":"21228377241","czas_s":32,"moc_S":102.9,"z_miernika":1,"tetno":null},
   {"od":898,"do":926,"id":"3415815062438417000","s":"38169108","a":"16215300750","czas_s":28,"moc_S":109.5,"z_miernika":1,"tetno":null},
@@ -5358,7 +5401,7 @@ proby: [
   {"od":2123,"do":2248,"id":"3541781146610977300","s":"9926797","a":"20445544821","czas_s":125,"moc_S":null,"z_miernika":0,"tetno":157},
 ],
 
-segmenty_pobrane: ["15650458577","15659929857","15718034220","15820597167","15875808667","15954703695","16130454908","16152610580","16182099651","16183714130","16194964157","16215300750","16225978401","16266432121","16286281071","16296395304","16306020934","16325922529","16336493568","16377663365","16479980049","16547212377","16566037541","17707959140","17708859621","18296163995","18328405840","18346607726","18360199343","18438077208","18454701002","18492969096","18530281768","18554597453","18619303262","18635140776","18692876636","18718998937","18729555478","18841404334","18945539070","18971344203","19000739541","19014149953","19033109585","19089641123","19179947367","19180109565","19201212771","19247803670","19415453209","19415474905","19415496764","19415517403","19415553503","19447815706","19728167402","19728195586","19728218329","19742428076","19756483940","19962190482","19972642177","20008658665","20029911411","20064645010","20088445195","20119310922","20146204393","20215674019","20231606233","20244006712","20260244166","20284521636","20285717904","20300861319","20312261598","20312457977","20340622812","20355804866","20380594844","20380985840","20411147741","20424105379","20435941951","20445544821","20474133210","20492364319","20505156505","20529357359","20530326337","20558172583","20568766154","20568952153","20612799201","20621852935","20821659456","20841633124","20842371402","20887153516","20899342292","20913272956","21025004699","21047377293","21047476090","21074680307","21122314231","21134838970","21170331073","21205760939","21205904144","21228377241","21228586486","21241044489","21253867532","21254358284","21276946726","21277297919","21300617189","21323891292","21324184512","21334993662","21357905808","21358300622","21370041915"],
+segmenty_pobrane: ["15650458577","15659929857","15718034220","15820597167","15875808667","15954703695","16130454908","16152610580","16182099651","16183714130","16194964157","16215300750","16225978401","16266432121","16286281071","16296395304","16306020934","16325922529","16336493568","16377663365","16479980049","16547212377","16566037541","17707959140","17708859621","18296163995","18328405840","18346607726","18360199343","18438077208","18454701002","18492969096","18530281768","18554597453","18619303262","18635140776","18692876636","18718998937","18729555478","18841404334","18945539070","18971344203","19000739541","19014149953","19033109585","19089641123","19179947367","19180109565","19201212771","19247803670","19415453209","19415474905","19415496764","19415517403","19415553503","19447815706","19728167402","19728195586","19728218329","19742428076","19756483940","19962190482","19972642177","20008658665","20029911411","20064645010","20088445195","20119310922","20146204393","20215674019","20231606233","20244006712","20260244166","20284521636","20285717904","20300861319","20312261598","20312457977","20340622812","20355804866","20380594844","20380985840","20411147741","20424105379","20435941951","20445544821","20474133210","20492364319","20505156505","20529357359","20530326337","20558172583","20568766154","20568952153","20612799201","20621852935","20821659456","20841633124","20842371402","20887153516","20899342292","20913272956","21025004699","21047377293","21047476090","21074680307","21122314231","21134838970","21170331073","21205760939","21205904144","21228377241","21228586486","21241044489","21253867532","21254358284","21276946726","21277297919","21300617189","21323891292","21324184512","21334993662","21357905808","21358300622","21370041915","21391579019","21391838896"],
 
 moc_krzywe: [
   {"a":"16130454908","w":{"1":111,"3":111,"5":111,"10":110,"15":110,"30":110,"40":110,"60":110,"120":110,"300":109,"480":104,"600":102,"900":100,"1200":99,"1800":99,"2700":93}},
@@ -5433,9 +5476,11 @@ moc_krzywe: [
   {"a":"21357905808","w":{"1":432,"3":397,"5":387,"10":346,"15":303,"30":271,"40":259,"60":236,"120":188,"300":146,"480":143,"600":143,"900":137,"1200":135,"1800":131}},
   {"a":"21358300622","w":{"1":251,"3":224,"5":204,"10":147,"15":139,"30":129,"40":127,"60":125,"120":123,"300":123,"480":123,"600":122,"900":120,"1200":119,"1800":119}},
   {"a":"21370041915","w":{"1":235,"3":196,"5":181,"10":180,"15":180,"30":180,"40":180,"60":180,"120":180,"300":174,"480":169,"600":167,"900":164,"1200":164,"1800":162,"2700":158}},
+  {"a":"21391579019","w":{"1":283,"3":192,"5":165,"10":132,"15":120,"30":120,"40":120,"60":120,"120":119,"300":118,"480":108,"600":108,"900":108,"1200":108,"1800":107}},
+  {"a":"21391838896","w":{"1":247,"3":181,"5":169,"10":146,"15":126,"30":125,"40":125,"60":124,"120":122,"300":119,"480":118,"600":116,"900":113,"1200":112,"1800":110}},
 ],
 
-moc_pobrana: ["16130454908","16152610580","16182099651","16183714130","16194964157","16215300750","16225978401","16266432121","16286281071","16296395304","16306020934","16325922529","16336493568","16377663365","16479980049","16547212377","16566037541","20215674019","20231606233","20244006712","20260244166","20284521636","20285717904","20300861319","20312261598","20312457977","20340622812","20355804866","20380594844","20380985840","20411147741","20424105379","20435941951","20474133210","20492364319","20505156505","20529357359","20530326337","20558172583","20568766154","20568952153","20612799201","20621852935","20821659456","20841633124","20842371402","20887153516","20899342292","20913272956","21025004699","21047377293","21047476090","21074680307","21122314231","21134838970","21170331073","21205760939","21205904144","21228377241","21228586486","21241044489","21253867532","21254358284","21276946726","21277297919","21300617189","21323891292","21324184512","21334993662","21357905808","21358300622","21370041915"],
+moc_pobrana: ["16130454908","16152610580","16182099651","16183714130","16194964157","16215300750","16225978401","16266432121","16286281071","16296395304","16306020934","16325922529","16336493568","16377663365","16479980049","16547212377","16566037541","20215674019","20231606233","20244006712","20260244166","20284521636","20285717904","20300861319","20312261598","20312457977","20340622812","20355804866","20380594844","20380985840","20411147741","20424105379","20435941951","20474133210","20492364319","20505156505","20529357359","20530326337","20558172583","20568766154","20568952153","20612799201","20621852935","20821659456","20841633124","20842371402","20887153516","20899342292","20913272956","21025004699","21047377293","21047476090","21074680307","21122314231","21134838970","21170331073","21205760939","21205904144","21228377241","21228586486","21241044489","21253867532","21254358284","21276946726","21277297919","21300617189","21323891292","21324184512","21334993662","21357905808","21358300622","21370041915","21391579019","21391838896"],
 
 // czas_ruchu_s — czas w ruchu. Zgodnie z regułą: wszystkie średnie zawsze z czasu w ruchu.
 aktywnosci: [
@@ -5603,6 +5648,8 @@ aktywnosci: [
   {"id":"21357905808","data":"2026-12-15T19:53:16","typ":"VirtualRide","dystans_m":15470.6,"czas_ruchu_s":1811,"czas_calkowity_s":1811,"przewyzszenie_m":151,"nazwa":"Zwift - Dùn Dash in Scotland","moc_sr":131,"z_miernika":1,"kalorie":226},
   {"id":"21358300622","data":"2026-12-15T20:26:52","typ":"VirtualRide","dystans_m":15103.1,"czas_ruchu_s":1809,"czas_calkowity_s":1809,"przewyzszenie_m":61,"nazwa":"Zwift - Beach Island Loop in Watopia","moc_sr":118,"z_miernika":1,"kalorie":204},
   {"id":"21370041915","data":"2026-12-16T19:58:36","typ":"VirtualRide","dystans_m":27160.5,"czas_ruchu_s":3042,"czas_calkowity_s":3042,"przewyzszenie_m":193,"nazwa":"Zwift - Long Tempo","moc_sr":150,"z_miernika":1,"kalorie":435,"rpe":8,"opis":"🗺️ Richmond Circuit in Richmond"},
+  {"id":"21391579019","data":"2026-12-18T20:51:23","typ":"VirtualRide","dystans_m":11701.6,"czas_ruchu_s":1943,"czas_calkowity_s":1983,"przewyzszenie_m":206,"nazwa":"Zwift - Tour Of Tewit Well in Yorkshire","moc_sr":109,"z_miernika":1,"kalorie":203,"opis":"🎉 Leveled up today"},
+  {"id":"21391838896","data":"2026-12-18T21:33:17","typ":"VirtualRide","dystans_m":13173.7,"czas_ruchu_s":1815,"czas_calkowity_s":1815,"przewyzszenie_m":116,"nazwa":"Zwift - Three Village Loop in Makuri Islands","moc_sr":110,"z_miernika":1,"kalorie":190},
 ]
 
 };
