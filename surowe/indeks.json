@@ -2,6 +2,46 @@
  "format": 1,
  "opis": "Indeks archiwum surowych danych jazd — szczegóły w surowe/README.md",
  "jazdy": {
+  "21391838896": {
+   "data": "2026-12-18T21:33:17Z",
+   "typ": "VirtualRide",
+   "nazwa": "Zwift - Three Village Loop in Makuri Islands",
+   "probek": 1816,
+   "strumienie": [
+    "time",
+    "distance",
+    "latlng",
+    "altitude",
+    "velocity_smooth",
+    "cadence",
+    "watts",
+    "moving",
+    "grade_smooth"
+   ],
+   "rowne_dlugosci": true,
+   "ukryte_gps": 0,
+   "pobrano": "2026-12-19T00:39Z"
+  },
+  "21391579019": {
+   "data": "2026-12-18T20:51:23Z",
+   "typ": "VirtualRide",
+   "nazwa": "Zwift - Tour Of Tewit Well in Yorkshire",
+   "probek": 1984,
+   "strumienie": [
+    "time",
+    "distance",
+    "latlng",
+    "altitude",
+    "velocity_smooth",
+    "cadence",
+    "watts",
+    "moving",
+    "grade_smooth"
+   ],
+   "rowne_dlugosci": true,
+   "ukryte_gps": 0,
+   "pobrano": "2026-12-19T00:39Z"
+  },
   "21370041915": {
    "data": "2026-12-16T19:58:36Z",
    "typ": "VirtualRide",
@@ -20,7 +60,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:45Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21358300622": {
    "data": "2026-12-15T20:26:52Z",
@@ -40,7 +80,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:45Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21357905808": {
    "data": "2026-12-15T19:53:16Z",
@@ -60,7 +100,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:45Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21334993662": {
    "data": "2026-12-13T17:59:59Z",
@@ -80,7 +120,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:45Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21324184512": {
    "data": "2026-12-12T21:12:04Z",
@@ -100,7 +140,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:46Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21323891292": {
    "data": "2026-12-12T20:41:57Z",
@@ -120,7 +160,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:46Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21300617189": {
    "data": "2026-12-10T19:31:31Z",
@@ -140,7 +180,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:46Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21277297919": {
    "data": "2026-12-08T20:01:19Z",
@@ -160,7 +200,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:46Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21276946726": {
    "data": "2026-12-08T19:30:57Z",
@@ -180,7 +220,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:46Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21254358284": {
    "data": "2026-12-06T20:18:44Z",
@@ -200,7 +240,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:46Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21253867532": {
    "data": "2026-12-06T19:56:41Z",
@@ -220,7 +260,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:46Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21241044489": {
    "data": "2026-12-05T18:14:43Z",
@@ -240,7 +280,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-18T00:46Z"
+   "pobrano": "2026-12-19T00:39Z"
   },
   "21228586486": {
    "data": "2026-12-04T18:38:17Z",
@@ -3016,7 +3056,7 @@
    "pobrano": "2026-11-11T19:45Z"
   }
  },
- "zaktualizowano": "2026-12-18T00:46Z",
+ "zaktualizowano": "2026-12-19T00:39Z",
  "pominiete_nie_jazdy": 8,
- "liczba_jazd": 156
+ "liczba_jazd": 158
 }
