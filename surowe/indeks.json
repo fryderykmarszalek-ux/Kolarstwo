@@ -2,6 +2,26 @@
  "format": 1,
  "opis": "Indeks archiwum surowych danych jazd — szczegóły w surowe/README.md",
  "jazdy": {
+  "21436535836": {
+   "data": "2026-12-22T21:45:26Z",
+   "typ": "VirtualRide",
+   "nazwa": "Zwift - Sprinter's Playground in Makuri Islands",
+   "probek": 1508,
+   "strumienie": [
+    "time",
+    "distance",
+    "latlng",
+    "altitude",
+    "velocity_smooth",
+    "cadence",
+    "watts",
+    "moving",
+    "grade_smooth"
+   ],
+   "rowne_dlugosci": true,
+   "ukryte_gps": 0,
+   "pobrano": "2026-12-23T01:28Z"
+  },
   "21413497490": {
    "data": "2026-12-20T19:34:26Z",
    "typ": "VirtualRide",
@@ -20,7 +40,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-22T02:43Z"
+   "pobrano": "2026-12-23T01:28Z"
   },
   "21413203564": {
    "data": "2026-12-20T18:54:52Z",
@@ -40,7 +60,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-22T02:43Z"
+   "pobrano": "2026-12-23T01:28Z"
   },
   "21391838896": {
    "data": "2026-12-18T21:33:17Z",
@@ -60,7 +80,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-22T02:43Z"
+   "pobrano": "2026-12-23T01:28Z"
   },
   "21391579019": {
    "data": "2026-12-18T20:51:23Z",
@@ -80,7 +100,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-22T02:43Z"
+   "pobrano": "2026-12-23T01:28Z"
   },
   "21370041915": {
    "data": "2026-12-16T19:58:36Z",
@@ -100,7 +120,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-22T02:43Z"
+   "pobrano": "2026-12-23T01:28Z"
   },
   "21358300622": {
    "data": "2026-12-15T20:26:52Z",
@@ -120,7 +140,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-22T02:44Z"
+   "pobrano": "2026-12-23T01:28Z"
   },
   "21357905808": {
    "data": "2026-12-15T19:53:16Z",
@@ -140,7 +160,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-22T02:44Z"
+   "pobrano": "2026-12-23T01:28Z"
   },
   "21334993662": {
    "data": "2026-12-13T17:59:59Z",
@@ -160,7 +180,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-22T02:44Z"
+   "pobrano": "2026-12-23T01:28Z"
   },
   "21324184512": {
    "data": "2026-12-12T21:12:04Z",
@@ -180,7 +200,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-22T02:44Z"
+   "pobrano": "2026-12-23T01:28Z"
   },
   "21323891292": {
    "data": "2026-12-12T20:41:57Z",
@@ -200,7 +220,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-22T02:44Z"
+   "pobrano": "2026-12-23T01:28Z"
   },
   "21300617189": {
    "data": "2026-12-10T19:31:31Z",
@@ -220,7 +240,7 @@
    ],
    "rowne_dlugosci": true,
    "ukryte_gps": 0,
-   "pobrano": "2026-12-22T02:44Z"
+   "pobrano": "2026-12-23T01:28Z"
   },
   "21277297919": {
    "data": "2026-12-08T20:01:19Z",
@@ -3096,7 +3116,7 @@
    "pobrano": "2026-11-11T19:45Z"
   }
  },
- "zaktualizowano": "2026-12-22T02:44Z",
+ "zaktualizowano": "2026-12-23T01:28Z",
  "pominiete_nie_jazdy": 8,
- "liczba_jazd": 160
+ "liczba_jazd": 161
 }
